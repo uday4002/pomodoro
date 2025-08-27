@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="pomodoro.css" />
+</head>
+
+<body>
+    <div class="bg-container">
+        <button class="info" id="info">How it works?</button>
+        <div class="pomodoro-container" id="pomodoro">
+            <h1 class="pomodoro-heading">POMODORO</h1>
+            <p class="pomodoro-paragraph">boost your focus and productivity</p>
+            <div id="timer">
+                <span id="minutes">45</span><span class="column">:</span><span id="seconds">00</span>
+            </div>
+            <div class="buttons">
+                <button id="start" class="startButton">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+        </div>
+        <div class="about" id="about">
+            <h1 class="pomodoro-heading about-heading">POMODORO</h1>
+            <p class="pomodoro-description">The Pomodoro Technique is a time management method developed by Francesco
+                Cirillo in the late 1980s. It uses a timer to break work into intervals, traditionally 25-45 minutes in
+                length, separated by short breaks. These intervals are called "pomodoros".</p>
+            <h1 class="sideheading">How It Works:</h1>
+            <ul class="list-container">
+                <li class="list-item"><span class="sub-heading">Choose a Task: </span>Select a task you want to work on.
+                </li>
+                <li class="list-item"><span class="sub-heading">Set a Timer: </span>Set the timer to 25-45 minutes (one
+                    Pomodoro).</li>
+                <li class="list-item"><span class="sub-heading">Work: </span>Work on the task until the timer rings.
+                </li>
+                <li class="list-item"><span class="sub-heading">Short Break: </span>Take a short break (usually 5-10
+                    minutes).</li>
+                <li class="list-item"><span class="sub-heading">Repeat: </span>Repeat the process for four pomodoros,
+                    then take a longer break (15-30 minutes).</li>
+            </ul>
+            <h1 class="sideheading">Benefits:</h1>
+            <ul>
+                <li class="list-item"><span class="sub-heading">Enhanced Focus: </span>By dedicating 25-45 minutes to a
+                    single task, distractions are minimized, and concentration is improved.</li>
+                <li class="list-item"><span class="sub-heading">Time Awareness: </span>The ticking timer creates a sense
+                    of urgency, encouraging you to complete tasks more efficiently.</li>
+                <li class="list-item"><span class="sub-heading">Regular Breaks: </span> Short breaks help to reduce
+                    mental fatigue and maintain consistent productivity throughout the day.</li>
+                <li class="list-item"><span class="sub-heading">Motivation and Momentum: </span>Breaking work into
+                    manageable intervals makes it easier to start and maintain momentum.</li>
+                <li class="list-item"><span class="sub-heading">Improved Planning: </span>Tracking the number of
+                    pomodoros spent on tasks provides insight into time usage, aiding better planning and estimation for
+                    future tasks.</li>
+            </ul>
+            <button id="back">Back</button>
+        </div>
+    </div>
+
+    <script src="pomodoro.js"></script>
+</body>
+
+</html>

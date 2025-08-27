@@ -1,0 +1,107 @@
+*{
+    margin:0px;
+}
+.bg-container{
+    background-color: aliceblue;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    flex-direction: column;
+}
+.pomodoro-container{
+    background-color: rgb(148, 251, 217);
+    border-radius:12px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+.pomodoro-heading{
+    font-weight:bold;
+    font-size:30px;
+    color:green;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.pomodoro-paragraph{
+    font-size:18px;
+    font-style:italic;
+    color:rgb(220, 104, 9);
+    margin-bottom:10px;
+    font-weight:600;
+}
+#minutes{
+    font-weight:bold;
+    font-size:45px;
+}
+#seconds{
+    font-weight:bold;
+    font-size:45px;
+}
+.column{
+    font-weight:500;
+    font-size:60px;
+}
+.startButton{
+    background-color:rgb(241, 177, 177);
+}
+button{
+    padding:6px;
+    background-color:red;
+    color:white;
+    padding:10px;
+    font-size:20px;
+    border-radius:8px;
+    border-width:1.5px;
+    border-color:rgb(144, 119, 72);
+}
+.buttons{
+    margin:10px;
+}
+#timer{
+    margin:10px;
+}
+.info{
+    width:150px;
+    margin:10px;
+}
+.about{
+    padding:10px;
+    background-color:rgb(242, 244, 229);
+}
+.about-heading{
+    text-align: center;
+}
+.pomodoro-description{
+    font-size:26px;
+    margin-top:10px;
+    margin-bottom:10px;
+    font-weight:600;
+    color:rgb(3, 38, 45);
+    font-style:italic;
+}
+.sideheading{
+    font-weight:bold;
+    font-size:28px;
+    font-family:Roboto;
+    margin-bottom:10px;
+    color:rgb(21, 113, 188);
+}
+.sub-heading{
+    font-weight:bold;
+    color:black;
+}
+.list-item{
+    font-size:23px;
+    margin-left:-20px;
+    margin:5px;
+    color:rgb(73, 15, 15);
+    font-style:italic;
+}
+.display{
+    display: none;
+}
+.list-container{
+    margin:10px;
+}
